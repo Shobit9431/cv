@@ -111,7 +111,7 @@ update-entry-figures = [
     'PyMuPDF==1.26.5',       # Convert PDF files to images
 ]
 create-executable = [
-    'pyinstaller>=6.17.0', # Build executables
+    'pyinstaller>=6.21.0', # Build executables
 ]
 
 # Tools Settings:

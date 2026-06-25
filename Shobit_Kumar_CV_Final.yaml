@@ -1,0 +1,130 @@
+cv:
+  name: Shobit Kumar
+  location: Bhilai, Chhattisgarh, India
+  email: shobitkumar9431@gmail.com
+  phone: "+919431778067"
+  social_networks:
+    - network: GitHub
+      username: Shobit9431
+    - network: LinkedIn
+      username: shobit-kumar-mehta-5565bb359
+
+  sections:
+    Career Objective:
+      - B.Tech IT student with skills in Python, Go (Golang), and Machine Learning. Seeking opportunities in Software Development and AI to apply my knowledge, contribute to innovative projects, and grow professionally.
+    
+    Education:
+      - institution: Rungta College of Engineering and Technology
+        area: Information Technology
+        degree: Bachelor of Technology
+        location: Bhilai, Chhattisgarh, India
+        start_date: "2023"
+        end_date: "2027"
+        highlights:
+          - "Current CGPA: 7.0/10"
+      - institution: Guru Gobind Singh Public School
+        area: PCM (Science)
+        degree: 12th (Senior Secondary)
+        location: Ranchi, Jharkhand, India
+        
+        
+        
+    Technical Skills:
+      - label: Languages
+        details: Go, Python, C, C++, Java, SQL
+      - label: Technical Interests
+        details: Generative AI, Machine Learning, Backend Development
+      - label: Tools
+        details: Git, GitHub
+
+    Internships/Experience:
+      - company: "[Infosys Springboard](https://drive.google.com/file/d/1sGPcX1O92WwdigOTYSyjtoleIKuiKJbI/view?usp=drivesdk)"
+        position: Software Development Intern
+        location: Remote
+        start_date: 2025-11
+        end_date: 2026-01
+        highlights:
+          - "Analyzed resumes and job descriptions to identify skill gaps."
+          - "Worked on Python-based data analysis and problem-solving tasks."
+          - "Gained knowledge of Software Development Life Cycle (SDLC)."
+          - "Improved analytical and technical skills through project-based learning."
+
+      - company: "[Edunet Foundation (AICTE)](https://drive.google.com/file/d/1N36vlzDhJ7TwmBeB6uBELSc3GponS_cD/view?usp=drivesdk)"
+        position: AI-ML Intern
+        location: Remote
+        start_date: 2026-01-15
+        end_date: 2026-02-26
+        highlights:
+          - "Performed data cleaning and preprocessing on real-world datasets."
+          - "Applied Machine Learning algorithms for predictive analysis."
+          - "Evaluated model performance using different techniques."
+          - "Generated meaningful insights from data to support decision-making."
+
+    Projects:
+      - name: Skill Gap AI
+        highlights:
+          - "An AI-powered platform designed to identify gaps between academic skills and industry requirements using Generative AI."
+      - name: Fake News Detection
+        highlights:
+          - "A machine learning project using Python and NLP to classify and flag misinformation."
+
+    Certifications:
+      - "[SAP Certified - SAP Generative AI Developer](https://drive.google.com/file/d/1iLk2cUIcZqCnUJV1Gk2ucWRv6hhZ9Z6s/view?usp=drivesdk)"
+      - "[Artificial Intelligence Fundamentals - IBM SkillsBuild](https://drive.google.com/file/d/1N36vlzDhJ7TwmBeB6uBELSc3GponS_cD/view?usp=drivesdk)"
+      - "[Python Foundation Certification - Infosys Springboard](https://drive.google.com/file/d/1sGPcX1O92WwdigOTYSyjtoleIKuiKJbI/view?usp=drivesdk)"
+
+    Achievements:
+      - "Infosys Springboard Python Foundation - Secured Python certification with high score"
+      - "SAP Certified - Successfully cleared the SAP Generative AI Developer certification"
+
+    Positions of Responsibility:
+      - "Technical Event Coordinator at Rungta College of Engineering and Technology - Coordinated department hackathons and coding seminars"
+
+    Soft Skills:
+      - "Communication, Leadership, Teamwork, Adaptability, Problem-solving"
+
+design:
+  theme: classic
+  page:
+    size: a4
+    top_margin: 0.5in
+    bottom_margin: 0.5in
+    left_margin: 0.5in
+    right_margin: 0.5in
+    show_footer: false
+    show_top_note: false
+  header:
+    alignment: center
+    connections:
+      separator: " | "
+      show_icons: false
+      display_urls_instead_of_usernames: true
+  section_titles:
+    type: with_full_line
+    line_thickness: 0.5pt
+    space_above: 0.35cm
+    space_below: 0.15cm
+  sections:
+    space_between_regular_entries: 0.25cm
+    space_between_text_based_entries: 0.1cm
+  entries:
+    side_space: 0cm
+  templates:
+    education_entry:
+      degree_column: null
+      main_column: |-
+        **INSTITUTION**
+        *DEGREE* in *AREA*
+        HIGHLIGHTS
+      date_and_location_column: |-
+        LOCATION
+        DATE
+    experience_entry:
+      main_column: |-
+        **COMPANY**
+        *POSITION*
+        HIGHLIGHTS
+      date_and_location_column: |-
+        LOCATION
+        DATE
+

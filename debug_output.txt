@@ -1,0 +1,6 @@
+PROGRESS: {'time_took': '87', 'message': 'Generated Typst', 'paths': [WindowsPath('rendercv_output/Shobit_Kumar_CV.typ')]}
+PROGRESS: {'time_took': '298', 'message': 'Generated PDF', 'paths': [WindowsPath('rendercv_output/Shobit_Kumar_CV.pdf')]}
+PROGRESS: {'time_took': '57', 'message': 'Generated PNG', 'paths': [WindowsPath('rendercv_output/Shobit_Kumar_CV_1.png')]}
+PROGRESS: {'time_took': '45', 'message': 'Generated Markdown', 'paths': [WindowsPath('rendercv_output/Shobit_Kumar_CV.md')]}
+PROGRESS: {'time_took': '47', 'message': 'Generated HTML', 'paths': [WindowsPath('rendercv_output/Shobit_Kumar_CV.html')]}
+DONE

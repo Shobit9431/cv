@@ -1,0 +1,66 @@
+cv:
+  name: Shobit Kumar
+  location: Bhilai, Chhattisgarh, India
+  email: shobitkumar9431@gmail.com
+  phone: "+919431778067"
+  social_networks:
+    - network: GitHub
+      username: Shobit9431
+    - network: LinkedIn
+      username: shobit-kumar-mehta-5565bb359
+
+  sections:
+    education:
+      - institution: Rungta College of Engineering and Technology
+        area: Information Technology
+        degree: Bachelor of Technology
+        location: Bhilai, India
+        start_date: "2023"
+        end_date: "2027"
+        highlights:
+          - "Current CGPA: 7.0/10"
+      - institution: Guru Gobind Singh Public School
+        area: PCM (Science)
+        degree: 12th (Senior Secondary)
+        location: Ranchi, India
+      
+    experience:
+      - company: Infosys Springboard
+        position: Software Development Intern
+        location: Remote
+        start_date: 2025-10
+        end_date: 2025-12
+        highlights:
+          - "Completed intensive training on backend logic and Python-based application architecture."
+          - "Worked on optimizing code performance and understanding software life cycle principles."
+      - company: Edunet Foundation (AICTE)
+        position: AI-ML Intern
+        location: Remote
+        start_date: 2026-01
+        end_date: 2026-02
+        highlights:
+          - "Applied Machine Learning algorithms to real-world datasets for predictive analysis."
+          - "Focused on data preprocessing and model evaluation in an industry-led environment."
+
+    projects:
+      - name: Skill Gap AI
+        highlights:
+          - "An AI-powered platform designed to identify gaps between academic skills and industry requirements."
+      - name: Fake News Detection
+        highlights:
+          - "A machine learning project using Python and NLP to classify and flag misinformation."
+
+    skills:
+      - label: Languages
+        details: Go, Python, C, C++, Java, SQL
+      - label: Technical Interests
+        details: Generative AI, Machine Learning, Backend Development
+      - label: Tools
+        details: Git, GitHub
+
+    certifications:
+      - "SAP Certified - SAP Generative AI Developer"
+      - "Artificial Intelligence Fundamentals - IBM SkillsBuild"
+      - "Python Foundation Certification - Infosys Springboard"
+design:
+  theme: sb2nov
